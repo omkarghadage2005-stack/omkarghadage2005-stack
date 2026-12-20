@@ -1,39 +1,54 @@
-# 👋 Hey, I'm Omkar Ghadage
+ Hey, I'm Omkar Ghadage!
 
 <div align="center">
 
-### 💻 B.Sc. Computer Science Student | Aspiring Developer
+ B.Sc. Computer Science Student | Aspiring IT Professional
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Web+Development+Enthusiast;Linux+%26+Red+Hat+Learner;Building+Projects+and+Learning+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Web+Development+Enthusiast;Linux+%26+Red+Hat+Learner;Forex+%26+Stock+Market+Enthusiast;Always+Learning+Something+New!" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+ About Me
 
-- 🎓 B.Sc. Computer Science Student
-- 💻 Interested in Web Development
-- 🐧 Learning Linux & Red Hat Administration
-- 🌱 Always learning new technologies
-- 🎯 Aspiring IT Professional
-- 🔥 Creator of OMsector
+-  B.Sc. Computer Science Student
+-  Passionate about Web Development
+-  Learning Linux & Red Hat Administration
+-  Exploring new technologies and practical projects
+-  Aspiring IT Professional
+-  Creator of OMsector
 
-## 🛠️ Tech Stack
+ Featured Project
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,linux,git,github,vscode" />
-</p>
-
-## 💻 Featured Project
-
-### 📈 OMsector – Share Market Notes
+ OMsector – Share Market Notes
 
 A web-based platform focused on Indian stock market education, trading concepts and market analysis.
 
-🌐 **Website:** https://omsector.onrender.com
+-  Website: https://omsector.onrender.com
+-  Focus: Trading Education & Market Analysis
+-  Technologies: HTML, CSS & JavaScript
 
-## 📊 GitHub Statistics
+ My Interests
+
+Technology
+- Web Development
+- Linux & Red Hat Administration
+- System Administration
+
+ Financial Markets
+- Forex Market Trading
+- Indian Stock Market
+- Technical Analysis
+- Trading Strategies & Risk Management
+
+ Sports & Creativity
+-  Running & Fitness
+-  Swimming
+-  Sports Activities
+-  Drawing & Creative Art
+
+ GitHub Statistics
 
 <div align="center">
 
@@ -47,24 +62,24 @@ A web-based platform focused on Indian stock market education, trading concepts 
 
 ---
 
-## 🎯 My Interests
+ Connect With Me
 
-- Web Development
-- Linux & Red Hat Administration
-- System Administration
-- Financial Markets
+<div align="center">
 
-## 🤝 Connect With Me
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omkarghadage2005-stack)
 
-- GitHub: [@omkarghadage2005-stack](https://github.com/omkarghadage2005-stack)
-- Website: [OMsector](https://omsector.onrender.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-ghadage-329398341/)
+
+[![Website](https://img.shields.io/badge/OMsector-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://omsector.onrender.com)
+
+</div>
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+  Thanks for visiting my GitHub Profile!
 
-**Keep Learning | Keep Building | Keep Growing 🚀**
+**Keep Learning | Keep Building | Keep Growing **
 
 </div>

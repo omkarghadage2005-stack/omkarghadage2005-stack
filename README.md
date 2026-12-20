@@ -21,7 +21,7 @@
 
  Featured Project
 
- OMsector – Share Market Notes
+ OGsector – Share Market Notes
 
 A web-based platform focused on Indian stock market education, trading concepts and market analysis.
 

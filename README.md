@@ -17,7 +17,7 @@
 -  Learning Linux & Red Hat Administration
 -  Exploring new technologies and practical projects
 -  Aspiring IT Professional
--  Creator of OMsector
+-  Creator of OGsector
 
  Featured Project
 

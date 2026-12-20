@@ -1,6 +1,6 @@
- Hey, I'm Omkar Ghadage! 👋
+ Hey, I'm Omkar Ghadage! 
 
- 💻 B.Sc. Computer Science Student | Aspiring IT Professional
+B.Sc. Computer Science Student | Aspiring IT Professional
 
 Welcome to my GitHub profile!
 
@@ -8,11 +8,11 @@ I'm passionate about technology, web development, Linux and system administratio
 
 
 *  About Me
-- 🎓 B.Sc. Computer Science Student
-- 💻 Interested in Web Development
-- 🐧 Learning Linux & Red Hat Administration
-- 🌱 Improving my technical skills every day
-- 🎯 Goal: Build a successful career in IT
+-  B.Sc. Computer Science Student
+-  Interested in Web Development
+-  Learning Linux & Red Hat Administration
+-  Improving my technical skills every day
+-  Goal: Build a successful career in IT
 
 *  Technical Skills
 
@@ -28,21 +28,21 @@ I'm passionate about technology, web development, Linux and system administratio
 
 A web-based platform for trading education and Indian stock market analysis.
 
-🌐 Website: https://omsector.onrender.com
+ Website: https://omsector.onrender.com
 
-* 📊 My Interests
+*  My Interests
 
 - Web Development
 - Linux & Red Hat Administration
 - System Administration
 - Financial Markets
 
-* 🤝 Connect With Me
+*  Connect With Me
 
 - GitHub: @omkarghadage2005-stack
 
 ---
 
-⭐ Thanks for visiting my profile!
+ Thanks for visiting my profile!
 
-** Keep Learning | Keep Building | Keep Growing 🚀 **
+** Keep Learning | Keep Building | Keep Growing  **

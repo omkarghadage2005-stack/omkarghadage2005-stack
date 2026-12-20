@@ -50,36 +50,15 @@ Technology
 
  GitHub Statistics
 
-<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=omkarghadage2005-stack&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkarghadage2005-stack&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=omkarghadage2005-stack&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
  Connect With Me
 
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omkarghadage2005-stack)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-ghadage-329398341/)
-
-[![Website](https://img.shields.io/badge/OMsector-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://omsector.onrender.com)
-
-</div>
-
----
-
-<div align="center">
+- GitHub: https://github.com/omkarghadage2005-stack
+- LinkedIn: https://www.linkedin.com/in/omkar-ghadage-329398341/
+- Website: https://omsector.onrender.com
 
   Thanks for visiting my GitHub Profile!
 
-**Keep Learning | Keep Building | Keep Growing **
+Keep Learning | Keep Building | Keep Growing 
 
-</div>

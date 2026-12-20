@@ -1,48 +1,70 @@
- Hey, I'm Omkar Ghadage! 
+# 👋 Hey, I'm Omkar Ghadage
 
-B.Sc. Computer Science Student | Aspiring IT Professional
+<div align="center">
 
-Welcome to my GitHub profile!
+### 💻 B.Sc. Computer Science Student | Aspiring Developer
 
-I'm passionate about technology, web development, Linux and system administration. I enjoy learning new technologies and building practical projects.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Web+Development+Enthusiast;Linux+%26+Red+Hat+Learner;Building+Projects+and+Learning+Every+Day" />
 
+</div>
 
-*  About Me
--  B.Sc. Computer Science Student
--  Interested in Web Development
--  Learning Linux & Red Hat Administration
--  Improving my technical skills every day
--  Goal: Build a successful career in IT
+---
 
-*  Technical Skills
+## 🚀 About Me
 
-- HTML
-- CSS
-- JavaScript
-- Linux
-- Git & GitHub
+- 🎓 B.Sc. Computer Science Student
+- 💻 Interested in Web Development
+- 🐧 Learning Linux & Red Hat Administration
+- 🌱 Always learning new technologies
+- 🎯 Aspiring IT Professional
+- 🔥 Creator of OMsector
 
-* My Projects
+## 🛠️ Tech Stack
 
-** OMsector – Share Market Notes **
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,linux,git,github,vscode" />
+</p>
 
-A web-based platform for trading education and Indian stock market analysis.
+## 💻 Featured Project
 
- Website: https://omsector.onrender.com
+### 📈 OMsector – Share Market Notes
 
-*  My Interests
+A web-based platform focused on Indian stock market education, trading concepts and market analysis.
+
+🌐 **Website:** https://omsector.onrender.com
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=omkarghadage2005-stack&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkarghadage2005-stack&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=omkarghadage2005-stack&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 My Interests
 
 - Web Development
 - Linux & Red Hat Administration
 - System Administration
 - Financial Markets
 
-*  Connect With Me
+## 🤝 Connect With Me
 
-- GitHub: @omkarghadage2005-stack
+- GitHub: [@omkarghadage2005-stack](https://github.com/omkarghadage2005-stack)
+- Website: [OMsector](https://omsector.onrender.com)
 
 ---
 
- Thanks for visiting my profile!
+<div align="center">
 
-** Keep Learning | Keep Building | Keep Growing  **
+### ⭐ Thanks for visiting my profile!
+
+**Keep Learning | Keep Building | Keep Growing 🚀**
+
+</div>
